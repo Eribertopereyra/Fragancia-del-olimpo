@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fragancia del Olimpo | Perfumes Árabes &amp; de Diseñador</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+    <div class="header-main-row">
+        <div class="logo-container">
+            <div class="olimpo-brand">
+                <img src="img/logo-olimpo.webp" alt="Fragancia del Olimpo" class="olimpo-logo-mini">
+                <div class="olimpo-brand-text">
+                    <h1 class="olimpo-title-inline">FRAGANCIA DEL OLIMPO</h1>
+                    <p class="slogan">✦ ESENCIA DIVINA • ELIXIR DE LOS DIOSES ✦</p>
+                </div>
+            </div>
+
+            <div class="store-meta-line">
+                <span class="store-hours">Lun–Vie: 8:30 AM – 5:00 PM | Sáb: 9:00 AM – 2:00 PM</span>
+                <span class="store-location">📍 Santo Domingo Oeste</span>
+                <span id="store-status" class="store-status">Cerrado · Abre martes 8:30 AM</span>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <select id="sort-price" class="header-sort-select" aria-label="Ordenar por precio">
+                <option value="default">Ordenar precio</option>
+                <option value="asc">Menor a mayor</option>
+                <option value="desc">Mayor a menor</option>
+            </select>
+            <button type="button" id="cart-btn" class="cart-btn">🛒 Carrito (<span id="cart-count">0</span>)</button>
+        </div>
+    </div>
+</header>
+
+    <!-- BARRA ÚNICA DE CATEGORÍAS, BÚSQUEDA Y MARCAS -->
+    <section class="controls clean-catalog-bar">
+        <div id="perfume-bg-slideshow" class="perfume-bg-slideshow" aria-hidden="true"></div>
+        <div class="filter-buttons">
+            <button type="button" class="filter-btn active" data-filter="todos">Todos</button>
+            <button type="button" class="filter-btn" data-filter="perfume">Perfumes</button>
+            <button type="button" class="filter-btn" data-filter="set">Sets de Regalo</button>
+        </div>
+
+        <input type="text" id="search-input" class="search-input" placeholder="Buscar perfume o set (ej. Club de Nuit, Yara, Khamrah, Eros...)">
+
+        <div id="gender-filters" class="gender-filter-row">
+    <button type="button" class="gender-btn" data-gender="hombre">
+        <span style="color:#2dd4bf;">♂</span> Hombre
+    </button>
+    <button type="button" class="gender-btn" data-gender="mujer">
+        <span style="color:#c084fc;">♀</span> Mujer
+    </button>
+    <button type="button" class="gender-btn" data-gender="unisex">
+        <span>✨</span> Unisex
+    </button>
+</div>
+        
+        <div id="brand-filters" class="brand-filters"></div>
+    </section>
+
+    <!-- CATÁLOGO DE PRODUCTOS -->
+    <main class="catalog-container">
+        <div id="products-grid" class="products-grid">
+            <!-- Los productos se cargan automáticamente desde script.js -->
+        </div>
+    </main>
+
+    <!-- MODAL DEL CARRITO -->
+    <div id="cart-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Tu Pedido</h3>
+                <button id="close-cart" class="close-btn">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <p class="empty-msg">Tu carrito está vacío.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="total-row">
+                    <span>Total estimado:</span>
+                    <span id="cart-total">RD$0</span>
+                </div>
+                <p id="wholesale-status" class="status-msg"></p>
+                <button id="whatsapp-btn" class="whatsapp-btn">📲 Ordenar por WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE DETALLES DEL PRODUCTO / SET -->
+    <div id="detail-modal" class="modal hidden">
+        <div class="modal-content detail-modal-content">
+            <div class="modal-header">
+                <h3 id="detail-title">Detalle de Fragancia</h3>
+                <button id="close-detail" class="close-btn">&times;</button>
+            </div>
+            <div id="detail-body" class="detail-body">
+                <!-- Se rellena automáticamente desde script.js -->
+            </div>
+            <div class="cart-footer">
+                <button id="detail-add-btn" class="whatsapp-btn detail-add-btn">+ Agregar al pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>© 2026 Multi Fragance RD — Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
